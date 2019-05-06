@@ -28,7 +28,8 @@ root@2b6bd2c19a8a:/californica# `bundle exec rake californica:ingest:ladnn_sampl
 
 You can also run `rake californica:ingest:connell_sample` to get more records and have two collections
 
-*To see all rake options run `rake -T`*
+*To see all rake options run `rake -T`*  
+*To see all the routes run rake routes*
 
 #### If this succeeds without error, you've successfully created your Californica environment and loaded some sample records.
 
