@@ -12,6 +12,7 @@ You will need to have your [local Californica running](https://github.com/UCLALi
 1. Go to https://github.com/UCLALibrary/eureka and download the csv files you want to use.
     + Bennet has 79 records  
     + Connell has 502 records
+    + Arkatov has 841 record
     + LA Daily News has over 5000
     + The ingest time is about 5 seconds per record
 1. Go to the californica local host http://localhost:3000/
